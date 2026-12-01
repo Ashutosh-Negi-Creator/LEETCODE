@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0518-coin-change-ii](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0518-coin-change-ii) |
 | [0605-can-place-flowers](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0605-can-place-flowers) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0673-number-of-longest-increasing-subsequence) |
+| [0695-max-area-of-island](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0740-delete-and-earn](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0740-delete-and-earn) |
 | [0845-longest-mountain-in-array](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0845-longest-mountain-in-array) |
 | [0905-sort-array-by-parity](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0905-sort-array-by-parity) |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0064-minimum-path-sum) |
 | [0221-maximal-square](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0221-maximal-square) |
+| [0695-max-area-of-island](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0931-minimum-falling-path-sum](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0931-minimum-falling-path-sum) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/1926-nearest-exit-from-entrance-in-maze) |
@@ -237,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0279-perfect-squares](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0322-coin-change) |
+| [0695-max-area-of-island](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0695-max-area-of-island) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 ## Complete Knapsack
 |  |
@@ -294,4 +297,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0083-remove-duplicates-from-sorted-list) |
+## Depth-First Search
+|  |
+| ------- |
+| [0695-max-area-of-island](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0695-max-area-of-island) |
+## Union-Find
+|  |
+| ------- |
+| [0695-max-area-of-island](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0695-max-area-of-island) |
 <!---LeetCode Topics End-->
