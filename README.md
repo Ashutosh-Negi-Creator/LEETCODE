@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0922-sort-array-by-parity-ii](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0922-sort-array-by-parity-ii) |
 | [0931-minimum-falling-path-sum](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/1020-number-of-enclaves) |
 | [1027-longest-arithmetic-subsequence](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/1027-longest-arithmetic-subsequence) |
 | [1035-uncrossed-lines](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/1035-uncrossed-lines) |
 | [1043-partition-array-for-maximum-sum](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/1043-partition-array-for-maximum-sum) |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0931-minimum-falling-path-sum](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/1020-number-of-enclaves) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 ## Memoization
@@ -250,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0994-rotting-oranges](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/1020-number-of-enclaves) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 ## Complete Knapsack
 |  |
@@ -312,9 +315,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0130-surrounded-regions](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0130-surrounded-regions) |
 | [0695-max-area-of-island](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0695-max-area-of-island) |
+| [1020-number-of-enclaves](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/1020-number-of-enclaves) |
 ## Union-Find
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0130-surrounded-regions) |
 | [0695-max-area-of-island](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0695-max-area-of-island) |
+| [1020-number-of-enclaves](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/1020-number-of-enclaves) |
 <!---LeetCode Topics End-->
