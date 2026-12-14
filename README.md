@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0922-sort-array-by-parity-ii) |
 | [1048-longest-string-chain](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/1048-longest-string-chain) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
 | ------- |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1143-longest-common-subsequence](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/1143-longest-common-subsequence) |
 | [1278-palindrome-partitioning-iii](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/1278-palindrome-partitioning-iii) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
 | ------- |
