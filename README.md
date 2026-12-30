@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/1926-nearest-exit-from-entrance-in-maze) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/2057-smallest-index-with-equal-value) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1143-longest-common-subsequence](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/1143-longest-common-subsequence) |
 | [1278-palindrome-partitioning-iii](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/1278-palindrome-partitioning-iii) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
@@ -161,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1027-longest-arithmetic-subsequence](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/1027-longest-arithmetic-subsequence) |
 | [1048-longest-string-chain](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/1048-longest-string-chain) |
 | [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/1218-longest-arithmetic-subsequence-of-given-difference) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Combinatorics
 |  |
 | ------- |
@@ -201,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/0383-ransom-note) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3467-transform-array-by-parity](https://github.com/Ashutosh-Negi-Creator/LEETCODE/tree/master/3467-transform-array-by-parity) |
 ## Divide and Conquer
 |  |
